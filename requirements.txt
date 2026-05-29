@@ -1,0 +1,21 @@
+# Core Framework
+langchain
+langchain-core
+
+# AI Provider Integrations
+langchain-google-genai
+langchain-openai
+langchain-groq
+
+# User Interface
+streamlit
+
+# Environment & Configurations
+python-dotenv
+
+# RAG & Document Processing Components
+langchain-community
+pypdf
+sentence-transformers
+chromadb
+
