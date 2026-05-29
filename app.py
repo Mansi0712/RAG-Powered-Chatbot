@@ -9,7 +9,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 load_dotenv()
 
 #loading the document
-data = PyPDFLoader('Airport Capacity.pdf')
+data = PyPDFLoader('your_file.pdf')
 pdf = data.load()
 print(len(pdf))
 
